@@ -1,0 +1,313 @@
+2025/07/23 10:44:31 [notice] 1#1: using the "epoll" event method
+2025/07/23 10:44:31 [notice] 1#1: nginx/1.29.0
+2025/07/23 10:44:31 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/23 10:44:31 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/23 10:44:31 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/23 10:44:31 [notice] 1#1: start worker processes
+2025/07/23 10:44:31 [notice] 1#1: start worker process 21
+2025/07/23 10:44:31 [notice] 1#1: start worker process 22
+2025/07/23 10:44:31 [notice] 1#1: start worker process 23
+2025/07/23 10:44:31 [notice] 1#1: start worker process 24
+2025/07/23 10:44:31 [notice] 1#1: start worker process 25
+2025/07/23 10:44:31 [notice] 1#1: start worker process 26
+2025/07/23 10:52:58 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/07/23 10:52:58 [notice] 21#21: gracefully shutting down
+2025/07/23 10:52:58 [notice] 22#22: gracefully shutting down
+2025/07/23 10:52:58 [notice] 24#24: gracefully shutting down
+2025/07/23 10:52:58 [notice] 25#25: gracefully shutting down
+2025/07/23 10:52:58 [notice] 21#21: exiting
+2025/07/23 10:52:58 [notice] 22#22: exiting
+2025/07/23 10:52:58 [notice] 24#24: exiting
+2025/07/23 10:52:58 [notice] 25#25: exiting
+2025/07/23 10:52:58 [notice] 22#22: exit
+2025/07/23 10:52:58 [notice] 24#24: exit
+2025/07/23 10:52:58 [notice] 21#21: exit
+2025/07/23 10:52:58 [notice] 25#25: exit
+2025/07/23 10:52:58 [notice] 26#26: gracefully shutting down
+2025/07/23 10:52:58 [notice] 26#26: exiting
+2025/07/23 10:52:58 [notice] 26#26: exit
+2025/07/23 10:52:58 [notice] 23#23: gracefully shutting down
+2025/07/23 10:52:58 [notice] 23#23: exiting
+2025/07/23 10:52:58 [notice] 23#23: exit
+2025/07/23 10:52:58 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/07/23 10:52:58 [notice] 1#1: worker process 22 exited with code 0
+2025/07/23 10:52:58 [notice] 1#1: worker process 25 exited with code 0
+2025/07/23 10:52:58 [notice] 1#1: worker process 23 exited with code 0
+2025/07/23 10:52:58 [notice] 1#1: worker process 24 exited with code 0
+2025/07/23 10:52:58 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/23 10:52:58 [notice] 1#1: signal 17 (SIGCHLD) received from 25
+2025/07/23 10:52:58 [notice] 1#1: signal 17 (SIGCHLD) received from 26
+2025/07/23 10:52:58 [notice] 1#1: worker process 26 exited with code 0
+2025/07/23 10:52:58 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/07/23 10:52:58 [notice] 1#1: worker process 21 exited with code 0
+2025/07/23 10:52:58 [notice] 1#1: exit
+2025/07/24 02:07:54 [notice] 1#1: using the "epoll" event method
+2025/07/24 02:07:54 [notice] 1#1: nginx/1.29.0
+2025/07/24 02:07:54 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/24 02:07:54 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/24 02:07:54 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/24 02:07:54 [notice] 1#1: start worker processes
+2025/07/24 02:07:54 [notice] 1#1: start worker process 21
+2025/07/24 02:07:54 [notice] 1#1: start worker process 22
+2025/07/24 02:07:54 [notice] 1#1: start worker process 23
+2025/07/24 02:07:54 [notice] 1#1: start worker process 24
+2025/07/24 02:07:54 [notice] 1#1: start worker process 25
+2025/07/24 02:07:54 [notice] 1#1: start worker process 26
+2025/07/24 03:46:23 [notice] 1#1: using the "epoll" event method
+2025/07/24 03:46:23 [notice] 1#1: nginx/1.29.0
+2025/07/24 03:46:23 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/24 03:46:23 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/24 03:46:23 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/24 03:46:23 [notice] 1#1: start worker processes
+2025/07/24 03:46:23 [notice] 1#1: start worker process 21
+2025/07/24 03:46:23 [notice] 1#1: start worker process 22
+2025/07/24 03:46:23 [notice] 1#1: start worker process 23
+2025/07/24 03:46:23 [notice] 1#1: start worker process 24
+2025/07/24 03:46:23 [notice] 1#1: start worker process 25
+2025/07/24 03:46:23 [notice] 1#1: start worker process 26
+2025/07/24 04:00:32 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/07/24 04:00:33 [notice] 23#23: gracefully shutting down
+2025/07/24 04:00:33 [notice] 21#21: gracefully shutting down
+2025/07/24 04:00:33 [notice] 22#22: gracefully shutting down
+2025/07/24 04:00:33 [notice] 26#26: gracefully shutting down
+2025/07/24 04:00:33 [notice] 24#24: gracefully shutting down
+2025/07/24 04:00:33 [notice] 25#25: gracefully shutting down
+2025/07/24 04:00:33 [notice] 23#23: exiting
+2025/07/24 04:00:33 [notice] 21#21: exiting
+2025/07/24 04:00:33 [notice] 22#22: exiting
+2025/07/24 04:00:33 [notice] 26#26: exiting
+2025/07/24 04:00:33 [notice] 24#24: exiting
+2025/07/24 04:00:33 [notice] 25#25: exiting
+2025/07/24 04:00:33 [notice] 23#23: exit
+2025/07/24 04:00:33 [notice] 22#22: exit
+2025/07/24 04:00:33 [notice] 21#21: exit
+2025/07/24 04:00:33 [notice] 26#26: exit
+2025/07/24 04:00:33 [notice] 24#24: exit
+2025/07/24 04:00:33 [notice] 25#25: exit
+2025/07/24 04:00:33 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2025/07/24 04:00:33 [notice] 1#1: worker process 23 exited with code 0
+2025/07/24 04:00:33 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 04:00:33 [notice] 1#1: signal 17 (SIGCHLD) received from 25
+2025/07/24 04:00:33 [notice] 1#1: worker process 21 exited with code 0
+2025/07/24 04:00:33 [notice] 1#1: worker process 22 exited with code 0
+2025/07/24 04:00:33 [notice] 1#1: worker process 24 exited with code 0
+2025/07/24 04:00:33 [notice] 1#1: worker process 25 exited with code 0
+2025/07/24 04:00:33 [notice] 1#1: worker process 26 exited with code 0
+2025/07/24 04:00:33 [notice] 1#1: exit
+2025/07/24 04:25:40 [notice] 1#1: using the "epoll" event method
+2025/07/24 04:25:40 [notice] 1#1: nginx/1.29.0
+2025/07/24 04:25:40 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/24 04:25:40 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/24 04:25:40 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/24 04:25:40 [notice] 1#1: start worker processes
+2025/07/24 04:25:40 [notice] 1#1: start worker process 21
+2025/07/24 04:25:40 [notice] 1#1: start worker process 22
+2025/07/24 04:25:40 [notice] 1#1: start worker process 23
+2025/07/24 04:25:40 [notice] 1#1: start worker process 24
+2025/07/24 04:25:40 [notice] 1#1: start worker process 25
+2025/07/24 04:25:40 [notice] 1#1: start worker process 26
+2025/07/24 08:49:43 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/07/24 08:49:43 [notice] 22#22: gracefully shutting down
+2025/07/24 08:49:43 [notice] 25#25: gracefully shutting down
+2025/07/24 08:49:43 [notice] 23#23: gracefully shutting down
+2025/07/24 08:49:43 [notice] 21#21: gracefully shutting down
+2025/07/24 08:49:43 [notice] 24#24: gracefully shutting down
+2025/07/24 08:49:43 [notice] 26#26: gracefully shutting down
+2025/07/24 08:49:43 [notice] 25#25: exiting
+2025/07/24 08:49:43 [notice] 22#22: exiting
+2025/07/24 08:49:43 [notice] 26#26: exiting
+2025/07/24 08:49:43 [notice] 24#24: exiting
+2025/07/24 08:49:43 [notice] 26#26: exit
+2025/07/24 08:49:43 [notice] 25#25: exit
+2025/07/24 08:49:43 [notice] 22#22: exit
+2025/07/24 08:49:43 [notice] 23#23: exiting
+2025/07/24 08:49:43 [notice] 23#23: exit
+2025/07/24 08:49:43 [notice] 24#24: exit
+2025/07/24 08:49:43 [notice] 21#21: exiting
+2025/07/24 08:49:43 [notice] 21#21: exit
+2025/07/24 08:49:46 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/07/24 08:49:46 [notice] 1#1: worker process 21 exited with code 0
+2025/07/24 08:49:46 [notice] 1#1: worker process 22 exited with code 0
+2025/07/24 08:49:46 [notice] 1#1: worker process 23 exited with code 0
+2025/07/24 08:49:46 [notice] 1#1: worker process 24 exited with code 0
+2025/07/24 08:49:46 [notice] 1#1: worker process 25 exited with code 0
+2025/07/24 08:49:46 [notice] 1#1: worker process 26 exited with code 0
+2025/07/24 08:49:46 [notice] 1#1: exit
+2025/07/24 08:50:53 [notice] 1#1: using the "epoll" event method
+2025/07/24 08:50:53 [notice] 1#1: nginx/1.29.0
+2025/07/24 08:50:53 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/24 08:50:53 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/24 08:50:53 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/24 08:50:53 [notice] 1#1: start worker processes
+2025/07/24 08:50:53 [notice] 1#1: start worker process 21
+2025/07/24 08:50:53 [notice] 1#1: start worker process 22
+2025/07/24 08:50:53 [notice] 1#1: start worker process 23
+2025/07/24 08:50:53 [notice] 1#1: start worker process 24
+2025/07/24 08:50:53 [notice] 1#1: start worker process 25
+2025/07/24 08:50:53 [notice] 1#1: start worker process 26
+2025/07/24 08:52:48 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/07/24 08:52:48 [notice] 21#21: gracefully shutting down
+2025/07/24 08:52:48 [notice] 22#22: gracefully shutting down
+2025/07/24 08:52:48 [notice] 24#24: gracefully shutting down
+2025/07/24 08:52:48 [notice] 21#21: exiting
+2025/07/24 08:52:48 [notice] 22#22: exiting
+2025/07/24 08:52:48 [notice] 24#24: exiting
+2025/07/24 08:52:48 [notice] 23#23: gracefully shutting down
+2025/07/24 08:52:48 [notice] 26#26: gracefully shutting down
+2025/07/24 08:52:48 [notice] 23#23: exiting
+2025/07/24 08:52:48 [notice] 25#25: gracefully shutting down
+2025/07/24 08:52:48 [notice] 26#26: exiting
+2025/07/24 08:52:48 [notice] 25#25: exiting
+2025/07/24 08:52:48 [notice] 26#26: exit
+2025/07/24 08:52:48 [notice] 22#22: exit
+2025/07/24 08:52:48 [notice] 24#24: exit
+2025/07/24 08:52:48 [notice] 21#21: exit
+2025/07/24 08:52:48 [notice] 25#25: exit
+2025/07/24 08:52:48 [notice] 23#23: exit
+2025/07/24 08:52:50 [notice] 1#1: signal 17 (SIGCHLD) received from 26
+2025/07/24 08:52:50 [notice] 1#1: worker process 26 exited with code 0
+2025/07/24 08:52:50 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 08:52:50 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/07/24 08:52:50 [notice] 1#1: worker process 22 exited with code 0
+2025/07/24 08:52:50 [notice] 1#1: worker process 21 exited with code 0
+2025/07/24 08:52:50 [notice] 1#1: worker process 24 exited with code 0
+2025/07/24 08:52:50 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 08:52:50 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2025/07/24 08:52:50 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2025/07/24 08:52:50 [notice] 1#1: worker process 23 exited with code 0
+2025/07/24 08:52:50 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 08:52:50 [notice] 1#1: signal 17 (SIGCHLD) received from 25
+2025/07/24 08:52:50 [notice] 1#1: worker process 25 exited with code 0
+2025/07/24 08:52:50 [notice] 1#1: exit
+2025/07/24 08:53:43 [notice] 1#1: using the "epoll" event method
+2025/07/24 08:53:43 [notice] 1#1: nginx/1.29.0
+2025/07/24 08:53:43 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/24 08:53:43 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/24 08:53:43 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/24 08:53:43 [notice] 1#1: start worker processes
+2025/07/24 08:53:43 [notice] 1#1: start worker process 21
+2025/07/24 08:53:43 [notice] 1#1: start worker process 22
+2025/07/24 08:53:43 [notice] 1#1: start worker process 23
+2025/07/24 08:53:43 [notice] 1#1: start worker process 24
+2025/07/24 08:53:43 [notice] 1#1: start worker process 25
+2025/07/24 08:53:43 [notice] 1#1: start worker process 26
+2025/07/24 09:06:17 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/07/24 09:06:17 [notice] 23#23: gracefully shutting down
+2025/07/24 09:06:17 [notice] 21#21: gracefully shutting down
+2025/07/24 09:06:17 [notice] 24#24: gracefully shutting down
+2025/07/24 09:06:17 [notice] 23#23: exiting
+2025/07/24 09:06:17 [notice] 21#21: exiting
+2025/07/24 09:06:17 [notice] 24#24: exiting
+2025/07/24 09:06:17 [notice] 26#26: gracefully shutting down
+2025/07/24 09:06:17 [notice] 25#25: gracefully shutting down
+2025/07/24 09:06:17 [notice] 26#26: exiting
+2025/07/24 09:06:17 [notice] 25#25: exiting
+2025/07/24 09:06:17 [notice] 22#22: gracefully shutting down
+2025/07/24 09:06:17 [notice] 22#22: exiting
+2025/07/24 09:06:17 [notice] 23#23: exit
+2025/07/24 09:06:17 [notice] 24#24: exit
+2025/07/24 09:06:17 [notice] 21#21: exit
+2025/07/24 09:06:17 [notice] 25#25: exit
+2025/07/24 09:06:17 [notice] 22#22: exit
+2025/07/24 09:06:17 [notice] 26#26: exit
+2025/07/24 09:06:19 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/07/24 09:06:19 [notice] 1#1: worker process 22 exited with code 0
+2025/07/24 09:06:19 [notice] 1#1: worker process 23 exited with code 0
+2025/07/24 09:06:19 [notice] 1#1: worker process 24 exited with code 0
+2025/07/24 09:06:19 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 09:06:19 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/07/24 09:06:19 [notice] 1#1: worker process 21 exited with code 0
+2025/07/24 09:06:19 [notice] 1#1: worker process 25 exited with code 0
+2025/07/24 09:06:19 [notice] 1#1: signal 17 (SIGCHLD) received from 25
+2025/07/24 09:06:19 [notice] 1#1: worker process 26 exited with code 0
+2025/07/24 09:06:19 [notice] 1#1: exit
+2025/07/24 09:06:33 [notice] 1#1: using the "epoll" event method
+2025/07/24 09:06:33 [notice] 1#1: nginx/1.29.0
+2025/07/24 09:06:33 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/24 09:06:33 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/24 09:06:33 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/24 09:06:33 [notice] 1#1: start worker processes
+2025/07/24 09:06:33 [notice] 1#1: start worker process 21
+2025/07/24 09:06:33 [notice] 1#1: start worker process 22
+2025/07/24 09:06:33 [notice] 1#1: start worker process 23
+2025/07/24 09:06:33 [notice] 1#1: start worker process 24
+2025/07/24 09:06:33 [notice] 1#1: start worker process 25
+2025/07/24 09:06:33 [notice] 1#1: start worker process 26
+2025/07/24 09:52:43 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/07/24 09:52:44 [notice] 21#21: gracefully shutting down
+2025/07/24 09:52:44 [notice] 26#26: gracefully shutting down
+2025/07/24 09:52:44 [notice] 21#21: exiting
+2025/07/24 09:52:44 [notice] 22#22: gracefully shutting down
+2025/07/24 09:52:44 [notice] 26#26: exiting
+2025/07/24 09:52:44 [notice] 24#24: gracefully shutting down
+2025/07/24 09:52:44 [notice] 22#22: exiting
+2025/07/24 09:52:44 [notice] 25#25: gracefully shutting down
+2025/07/24 09:52:44 [notice] 23#23: gracefully shutting down
+2025/07/24 09:52:44 [notice] 24#24: exiting
+2025/07/24 09:52:44 [notice] 25#25: exiting
+2025/07/24 09:52:44 [notice] 23#23: exiting
+2025/07/24 09:52:44 [notice] 26#26: exit
+2025/07/24 09:52:44 [notice] 21#21: exit
+2025/07/24 09:52:44 [notice] 22#22: exit
+2025/07/24 09:52:44 [notice] 24#24: exit
+2025/07/24 09:52:44 [notice] 23#23: exit
+2025/07/24 09:52:44 [notice] 25#25: exit
+2025/07/24 09:52:46 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2025/07/24 09:52:46 [notice] 1#1: worker process 24 exited with code 0
+2025/07/24 09:52:46 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 09:52:46 [notice] 1#1: signal 17 (SIGCHLD) received from 26
+2025/07/24 09:52:46 [notice] 1#1: worker process 26 exited with code 0
+2025/07/24 09:52:46 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 09:52:46 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2025/07/24 09:52:46 [notice] 1#1: worker process 23 exited with code 0
+2025/07/24 09:52:46 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 09:52:46 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/07/24 09:52:46 [notice] 1#1: worker process 21 exited with code 0
+2025/07/24 09:52:46 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/24 09:52:46 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/07/24 09:52:46 [notice] 1#1: worker process 22 exited with code 0
+2025/07/24 09:52:46 [notice] 1#1: worker process 25 exited with code 0
+2025/07/24 09:52:46 [notice] 1#1: exit
+2025/07/25 03:20:31 [notice] 1#1: using the "epoll" event method
+2025/07/25 03:20:31 [notice] 1#1: nginx/1.29.0
+2025/07/25 03:20:31 [notice] 1#1: built by gcc 12.2.0 (Debian 12.2.0-14+deb12u1) 
+2025/07/25 03:20:31 [notice] 1#1: OS: Linux 6.8.0-64-generic
+2025/07/25 03:20:31 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/07/25 03:20:31 [notice] 1#1: start worker processes
+2025/07/25 03:20:31 [notice] 1#1: start worker process 21
+2025/07/25 03:20:31 [notice] 1#1: start worker process 22
+2025/07/25 03:20:31 [notice] 1#1: start worker process 23
+2025/07/25 03:20:31 [notice] 1#1: start worker process 24
+2025/07/25 03:20:31 [notice] 1#1: start worker process 25
+2025/07/25 03:20:31 [notice] 1#1: start worker process 26
+2025/07/25 08:50:49 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/07/25 08:50:50 [notice] 24#24: gracefully shutting down
+2025/07/25 08:50:50 [notice] 21#21: gracefully shutting down
+2025/07/25 08:50:50 [notice] 22#22: gracefully shutting down
+2025/07/25 08:50:50 [notice] 25#25: gracefully shutting down
+2025/07/25 08:50:50 [notice] 26#26: gracefully shutting down
+2025/07/25 08:50:50 [notice] 23#23: gracefully shutting down
+2025/07/25 08:50:50 [notice] 24#24: exiting
+2025/07/25 08:50:50 [notice] 21#21: exiting
+2025/07/25 08:50:50 [notice] 25#25: exiting
+2025/07/25 08:50:50 [notice] 21#21: exit
+2025/07/25 08:50:50 [notice] 24#24: exit
+2025/07/25 08:50:50 [notice] 26#26: exiting
+2025/07/25 08:50:50 [notice] 23#23: exiting
+2025/07/25 08:50:50 [notice] 23#23: exit
+2025/07/25 08:50:50 [notice] 22#22: exiting
+2025/07/25 08:50:50 [notice] 25#25: exit
+2025/07/25 08:50:50 [notice] 26#26: exit
+2025/07/25 08:50:50 [notice] 22#22: exit
+2025/07/25 08:50:54 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/07/25 08:50:54 [notice] 1#1: worker process 22 exited with code 0
+2025/07/25 08:50:54 [notice] 1#1: worker process 24 exited with code 0
+2025/07/25 08:50:54 [notice] 1#1: worker process 25 exited with code 0
+2025/07/25 08:50:54 [notice] 1#1: worker process 26 exited with code 0
+2025/07/25 08:50:54 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/25 08:50:54 [notice] 1#1: signal 17 (SIGCHLD) received from 26
+2025/07/25 08:50:54 [notice] 1#1: worker process 21 exited with code 0
+2025/07/25 08:50:54 [notice] 1#1: signal 29 (SIGIO) received
+2025/07/25 08:50:54 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2025/07/25 08:50:54 [notice] 1#1: worker process 23 exited with code 0
+2025/07/25 08:50:54 [notice] 1#1: exit

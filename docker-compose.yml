@@ -1,0 +1,204 @@
+version: '3.9'
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: images/frontend/Dockerfile
+    ports:
+      - 5173:5173
+    env_file:
+      - .env  
+    volumes:
+      - ./src/frontend:/app
+      - /app/node_modules
+    networks:
+      - app-network
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:latest
+    ports:
+      - "8080:80"
+    volumes:
+      - ./src/backend/logs:/var/log/nginx
+      - ./images/nginx/conf.d/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - backend
+    networks:
+      - app-network
+    restart: unless-stopped
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.13.0
+    container_name: elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false          
+      - xpack.security.enrollment.enabled=false
+      - network.host=0.0.0.0
+    ports:
+      - "9200:9200"
+    volumes:
+      - es_data:/usr/share/elasticsearch/data
+    networks:
+      - elk
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.13.0
+    container_name: kibana
+    environment:
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+      - xpack.security.enabled=false      
+    ports:
+      - "5601:5601"
+    depends_on:
+      - elasticsearch
+    networks:
+      - elk
+
+  spark-master:
+    build:
+      context: .
+      dockerfile: images/spark/Dockerfile
+    container_name: spark-master
+    environment:
+      - SPARK_MODE=master
+      - HOME=/tmp
+      - IVY_HOME=/tmp/.ivy2
+    ports:
+      - "7077:7077"
+      - "9090:8080"
+    volumes:
+      - ./src/backend/logs:/logs
+      - ./src/spark_jobs/scripts:/scripts
+      - ./src/spark_jobs/ivy_cache:/tmp/.ivy2
+    networks:
+      - app-network
+      - elk
+    user: root
+    stdin_open: true   
+    tty: true    
+
+  spark-worker:
+    build:
+      context: .
+      dockerfile: images/spark/Dockerfile
+    container_name: spark-worker
+    depends_on:
+      - spark-master
+    environment:
+      - SPARK_MODE=worker
+      - SPARK_MASTER_URL=spark://spark-master:7077
+      - HOME=/tmp
+      - IVY_HOME=/tmp/.ivy2
+    ports:
+      - "9091:8081"
+    volumes:
+      - ./src/backend/logs:/logs
+      - ./src/spark_jobs/scripts:/scripts
+      - ./src/spark_jobs/ivy_cache:/tmp/.ivy2
+    networks:
+      - app-network
+      - elk
+    user: root
+    stdin_open: true   
+    tty: true    
+
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.6.1
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+    networks:
+      - elk
+
+  kafka:
+    image: confluentinc/cp-kafka:7.6.1
+    depends_on:
+      - zookeeper
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    networks:
+      - elk
+
+  kafdrop:
+    image: obsidiandynamics/kafdrop:latest
+    container_name: kafdrop
+    ports:
+      - "9000:9000"
+    environment:
+      KAFKA_BROKERCONNECT: "kafka:9092"
+      JVM_OPTS: "-Xms32M -Xmx64M"
+    depends_on:
+      - kafka
+    networks:
+      - elk
+      
+  filebeat:
+    image: docker.elastic.co/beats/filebeat:8.13.0
+    user: root
+    volumes:
+      - ./src/backend/logs:/var/log/nginx:ro
+      - ./images/filebeat/filebeat.yml:/usr/share/filebeat/filebeat.yml:ro
+    depends_on:
+      - kafka
+    networks:
+      - elk
+    
+  backend:
+    build:
+      context: .
+      dockerfile: images/backend/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./src/backend:/app
+    env_file:
+      - .env
+    networks:
+      - app-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.2-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+    command: ["redis-server", "--appendonly", "yes"]
+    restart: unless-stopped
+    networks:
+      - app-network
+
+  db:
+    image: postgres:15
+    container_name: postgres
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - 5432:5432
+    networks:
+      - app-network
+
+volumes:
+  es_data:
+  pgdata:
+  redisdata:
+
+networks:
+  app-network:
+    driver: bridge
+  elk:
+    driver: bridge
